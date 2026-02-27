@@ -1,7 +1,4 @@
-# Web-absensi
-Web
 [index.html](https://github.com/user-attachments/files/25591349/index.html)
-<!doctype html>
 <html lang="id" class="h-full">
  <head>
   <meta charset="UTF-8">
